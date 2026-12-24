@@ -1,7 +1,11 @@
 # Draw Your Wisp Open Golf Card
 
+![make.fun bounty](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7.svg)
+![rank](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7/qingwaUU/wisp-open-golf-card-20261224/rank.svg)
+![reward](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7/qingwaUU/wisp-open-golf-card-20261224/reward.svg)
+
 Entry for the make.fun bounty:
-https://make.fun/bounty/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7
+[Draw Your Wisp Open Golf Card](https://make.fun/bounty/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7)
 
 Ten white golf balls on a rolling fairway, one per Wisp Open hole, each
 ball carrying the byte count of the program that solved it. Bytes are
