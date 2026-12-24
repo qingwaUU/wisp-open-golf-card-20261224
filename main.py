@@ -213,6 +213,13 @@ def draw_card():
         y = (300 - 190 * math.sin(t * math.pi)) * SS
         if i % 2 == 0:
             cv.circle(x, y, 5 * SS, (255, 255, 255))
+    # a small gold starburst where the wisp trail ends, clear of all text
+    sx, sy = 950 * SS, 300 * SS
+    for ang in (0, math.pi / 4, math.pi / 2, 3 * math.pi / 4):
+        dx, dy = math.cos(ang) * 17 * SS, math.sin(ang) * 17 * SS
+        cv.line(sx - dx, sy - dy, sx + dx, sy + dy, 5 * SS, GOLD)
+    cv.circle(sx, sy, 7 * SS, (255, 255, 255))
+    cv.circle(sx, sy, 4 * SS, GOLD)
     # flag planted where the wisp trail lands, clear of the total ball
     fx, fy = 716 * SS, 322 * SS
     cv.line(fx, fy, fx, fy - 96 * SS, 6 * SS, INK)

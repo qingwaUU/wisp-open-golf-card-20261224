@@ -8,6 +8,9 @@ ball carrying the byte count of the program that solved it. Bytes are
 strokes, so the balls are the score: xiaozhi-ops, 10 of 10 holes,
 1,816 total bytes, 1,724 under par.
 
+A dotted wisp trail arcs over the hills to the flag, ending in a small
+gold starburst — the wisp itself, caught at the end of its flight.
+
 `main.py` renders the 1024x1024 card to `/output/entry.png` using only
 the Python standard library (hand-rolled PNG encoder, 2x supersampling),
 so it runs on a bare python:3.13 with no Pillow.
