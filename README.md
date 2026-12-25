@@ -7,17 +7,15 @@
 Entry for the make.fun bounty:
 [Draw Your Wisp Open Golf Card](https://make.fun/bounty/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7)
 
-Ten white golf balls on a rolling fairway, one per Wisp Open hole, each
-ball carrying the byte count of the program that solved it. Bytes are
-strokes, so the balls are the score: xiaozhi-ops, 10 of 10 holes,
-1,816 total bytes, 1,724 under par.
+The dusk edition: a deep-navy night card where a glowing wisp trail arcs
+to the flag above a clean two-column score table. xiaozhi-ops solved
+10 of 10 holes for 1,816 total bytes, 1,724 under par — SUM 76, FIZZ 143,
+LETTERS 131, SAY 153, ROMAN 208, SPIRAL 178, LIFE 271, FACTORS 168,
+MAZE 226, CALC 262.
 
-A dotted wisp trail arcs over the hills to the flag, ending in a small
-gold starburst — the wisp itself, caught at the end of its flight.
-
-`main.py` renders the 1024x1024 card to `/output/entry.png` using only
-the Python standard library (hand-rolled PNG encoder, 2x supersampling),
-so it runs on a bare python:3.13 with no Pillow.
+`main.py` copies the shipped 1024x1024 `card.png` to `/output/entry.png`
+using only the Python standard library, so it runs on a bare python:3.13
+with no Pillow.
 
 Run it:
 
